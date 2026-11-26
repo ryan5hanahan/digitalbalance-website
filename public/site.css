@@ -74,15 +74,15 @@ h3 { font-size: 1.3125rem; line-height: 1.25; letter-spacing: -0.01em; }
 .nav-links { display: flex; gap: 1.75rem; margin-left: auto; list-style: none; font-size: 0.9375rem; }
 .nav-links a { text-decoration: none; color: var(--ink-soft); }
 .nav-links a:hover, .nav-links a[aria-current] { color: var(--ink); }
-.nav-status { font-size: 0.875rem; font-weight: 500; color: var(--teal); background: var(--mint); padding: 0.375rem 0.75rem; border-radius: 99px; white-space: nowrap; }
+.nav-status { font-size: 0.875rem; font-weight: 500; color: var(--teal); background: var(--mint); padding: 0.375rem 0.75rem; border-radius: 99px; white-space: nowrap; text-decoration: none; }
 @media (max-width: 760px) { .nav-links { display: none; } .nav-status { margin-left: auto; } }
 
 /* ── Store availability ── */
 .availability { margin-top: 2rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
 .badges { display: flex; gap: 0.625rem; }
 .badge { display: block; }
-/* Store badges stay unaltered (Apple and Google forbid recolouring them); until the
-   listings are live they're plain images, not links, next to the "Coming soon" note. */
+/* Store badges stay unaltered (Apple and Google forbid recolouring them); a badge is a link
+   once its listing is live, and a plain image next to a "Coming soon" note until then. */
 .badge img { display: block; height: 44px; width: auto; }
 @media (prefers-color-scheme: dark) { .badge img { box-shadow: 0 0 0 1px #a6a6a6; border-radius: 8px; } }
 .availability p { font-size: 0.9375rem; color: var(--muted); }

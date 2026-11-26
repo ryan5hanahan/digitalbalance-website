@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="site.css">
   <meta property="og:title" content="Digital Balance">
-  <meta property="og:description" content="23 short, ACT-based lessons, 7 exercises and 17 bonus lessons to stop reaching for your phone without meaning to. $1.99, once. Coming soon to iPhone and Android.">
+  <meta property="og:description" content="23 short, ACT-based lessons, 7 exercises and 17 bonus lessons to stop reaching for your phone without meaning to. $1.99, once. Out now on Android, coming soon to iPhone.">
   <meta property="og:type" content="website">
   <style>
     .home-support { margin-top: clamp(3rem, 6vw, 4.5rem); }
@@ -49,10 +49,10 @@
       background: #0d1513;
       box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent), 0 40px 80px -30px rgba(6, 51, 45, 0.45);
     }
-    .phone-screen { border-radius: 2.2rem; overflow: hidden; background: #faf8f5; }
-    .phone-bar { display: flex; justify-content: space-between; align-items: center; padding: 0.7rem 1.5rem 0.2rem; font-size: 0.75rem; font-weight: 600; color: #0f172a; background: #faf8f5; }
+    .phone-screen { position: relative; border-radius: 2.2rem; overflow: hidden; background: #faf8f5; }
+    .phone-bar { position: absolute; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0.7rem 1.5rem 0.2rem; font-size: 0.75rem; font-weight: 600; color: #0f172a; }
     .phone img { display: block; width: 100%; height: auto; }
-    @media (prefers-color-scheme: dark) { .phone-screen, .phone-bar { background: #0e1513; color: #eef3f1; } }
+    @media (prefers-color-scheme: dark) { .phone-screen { background: #0e1513; } .phone-bar { color: #eef3f1; } }
 
     /* ── Sections ── */
     section { padding: clamp(4rem, 9vw, 7rem) 0; }
@@ -110,7 +110,7 @@
         <li><a href="./#price">Price</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
-      <span class="nav-status">Coming soon</span>
+      <a class="nav-status" href="https://play.google.com/store/apps/details?id=com.onticllc.digitalbalance">On Google Play</a>
     </div>
   </header>
 
@@ -132,11 +132,11 @@
           </div>
 
           <div class="availability">
-            <div class="badges" aria-hidden="true">
+            <div class="badges">
               <span class="badge"><img src="app-store-badge.svg" alt=""></span>
-              <span class="badge"><img src="google-play-badge.svg" alt=""></span>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=com.onticllc.digitalbalance"><img src="google-play-badge.svg" alt="Get it on Google Play"></a>
             </div>
-            <p><strong>Coming soon</strong> to iPhone and Android.<br>$1.99, once.</p>
+            <p><strong>Out now</strong> on Android. Coming soon to iPhone.<br>$1.99, once.</p>
           </div>
         </div>
 
@@ -145,7 +145,7 @@
             <div class="phone-bar" aria-hidden="true"><span>9:41</span><svg width="44" height="11" viewBox="0 0 44 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="3" width="3" height="8" rx="1"/><rect x="13.5" y="1" width="3" height="10" rx="1"/><rect x="21" y="0.5" width="20" height="10" rx="3" fill="none" stroke="currentColor" stroke-opacity="0.45"/><rect x="23" y="2.5" width="14" height="6" rx="1.5"/></svg></div>
             <picture>
               <source srcset="screens/home-dark.webp" media="(prefers-color-scheme: dark)">
-              <img src="screens/home-light.webp" alt="" width="393" height="660">
+              <img src="screens/home-light.webp" alt="" width="402" height="874">
             </picture>
           </div>
         </div>
@@ -162,7 +162,7 @@
             <div class="phone"><div class="phone-screen">
               <picture>
                 <source srcset="screens/lesson-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="screens/lesson-light.webp" alt="A lesson called Noticing Urges, with a button to take its short quiz" width="393" height="660" loading="lazy">
+                <img src="screens/lesson-light.webp" alt="Lesson 13 of 23, Values and Screens" width="402" height="874" loading="lazy">
               </picture>
             </div></div>
             <figcaption>
@@ -174,19 +174,19 @@
             <div class="phone"><div class="phone-screen">
               <picture>
                 <source srcset="screens/checkin-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="screens/checkin-light.webp" alt="The daily check-in, a five-step scale from Autopilot to Fully intentional" width="393" height="660" loading="lazy">
+                <img src="screens/checkin-light.webp" alt="The daily check-in, a five-step scale from Autopilot to Fully aligned" width="402" height="874" loading="lazy">
               </picture>
             </div></div>
             <figcaption>
               <h3>Check in once a day</h3>
-              <p>One question: how intentional were your digital choices today? Answer from Autopilot to Fully intentional.</p>
+              <p>One question: how well did your choices match what matters to you today? Answer from Autopilot to Fully aligned.</p>
             </figcaption>
           </figure>
           <figure>
             <div class="phone"><div class="phone-screen">
               <picture>
                 <source srcset="screens/awareness-dark.webp" media="(prefers-color-scheme: dark)">
-                <img src="screens/awareness-light.webp" alt="The Awareness screen, listing recent check-ins and a seven-day average" width="393" height="660" loading="lazy">
+                <img src="screens/awareness-light.webp" alt="The Awareness screen, listing recent check-ins and a seven-day average" width="402" height="874" loading="lazy">
               </picture>
             </div></div>
             <figcaption>
@@ -214,7 +214,7 @@
           <div class="phone-screen">
             <picture>
               <source srcset="screens/privacy-dark.webp" media="(prefers-color-scheme: dark)">
-              <img src="screens/privacy-light.webp" alt="" width="393" height="660" loading="lazy">
+              <img src="screens/privacy-light.webp" alt="" width="402" height="874" loading="lazy">
             </picture>
           </div>
         </div>
@@ -268,11 +268,11 @@
               <li>data collection</li>
             </ul>
             <div class="availability">
-              <div class="badges" aria-hidden="true">
+              <div class="badges">
                 <span class="badge"><img src="app-store-badge.svg" alt=""></span>
-                <span class="badge"><img src="google-play-badge.svg" alt=""></span>
+                <a class="badge" href="https://play.google.com/store/apps/details?id=com.onticllc.digitalbalance"><img src="google-play-badge.svg" alt="Get it on Google Play"></a>
               </div>
-              <p><strong>Coming soon</strong> to the App Store and Google Play.</p>
+              <p><strong>Out now</strong> on Google Play. Coming soon to the App Store.</p>
             </div>
           </div>
         </div>
@@ -326,10 +326,10 @@
 
     // Core lessons in program order (digital-balance/src/content/program.json), with the
     // lessons that are followed by an exercise. The strip shows the same progress as the
-    // home-screen screenshot: four lessons done, lesson 5 next.
-    const lessons = ["Welcome to Digital Balance", "What is Digital Addiction?", "The Hooked Brain", "Screen Time Awareness", "Noticing Urges", "Autopilot Scrolling", "The Notification Trap", "FOMO and Comparison", "Thoughts About Missing Out", "Making Space for Discomfort", "Present Moment Practice", "Observer Self and Screens", "Values and Screens", "Committed Actions Offline", "Digital Boundaries", "Building New Habits", "Mindful Social Media", "Why Outrage Pays", "AI and Digital Balance", "Sleep and Screens", "Relationships and Screens", "Compassion for Slips", "Your Digital Balance Plan"];
+    // home-screen screenshot: nine lessons done, lesson 10 next.
+    const lessons = ["Welcome to Digital Balance", "What Is Digital Addiction?", "The Hooked Brain", "Screen Time Awareness", "Noticing Urges", "Autopilot Scrolling", "The Notification Trap", "FOMO and Comparison", "Thoughts About Missing Out", "Making Space for Discomfort", "Present Moment Practice", "Observer Self and Screens", "Values and Screens", "Committed Actions Offline", "Digital Boundaries", "Building New Habits", "Mindful Social Media", "Why Outrage Pays", "AI and Digital Balance", "Sleep and Screens", "Relationships and Screens", "Compassion for Slips", "Your Digital Balance Plan"];
     const exercises = { 1: 'Intention Setting', 5: 'The Pause', 7: 'Notification Inventory', 13: 'App Audit', 14: 'Gratitude for Offline', 18: 'The Crowd Check', 20: 'Digital Sunset' };
-    const done = 4;
+    const done = 9;
 
     const marks = document.getElementById('marks');
     const readout = document.getElementById('readout');
